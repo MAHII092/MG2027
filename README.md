@@ -131,7 +131,7 @@ The long-term vision is to bring personal productivity, financial awareness, aca
 
 ## 👨‍💻 Developer
 
-**Mahesh Sagar**
+**Ms builds**
 
 Project: Life OS 2027
 
